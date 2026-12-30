@@ -1,0 +1,860 @@
+
+/* =========================================
+   EDUBRIDGE - MAIN STYLESHEET
+   Colour Palette:
+   Deep Forest: #183B36
+   Soft Sage:   #DCE8DC
+   Warm Ivory:  #F4F1E9
+   Muted Gold:  #D8A76C
+   Charcoal:    #333A38
+========================================= */
+
+
+/* =========================================
+   1. GENERAL STYLING
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4F1E9;
+    color: #333A38;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 8%;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    border-bottom: 1px solid #e8e9e5;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #183B36;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #D8A76C;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navbar nav a {
+    color: #333A38;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.navbar nav a:hover {
+    color: #D8A76C;
+}
+
+.navbar select {
+    padding: 9px 12px;
+    border: 1px solid #dce3dc;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #183B36;
+}
+
+
+/* =========================================
+   3. BUTTONS
+========================================= */
+
+.btn-primary {
+    display: inline-block;
+    padding: 13px 25px;
+    background-color: #183B36;
+    color: #ffffff;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #28574e;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   4. HOME PAGE - HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 490px;
+    padding: 80px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    background-color: #DCE8DC;
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: #967344;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    color: #183B36;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #B88950;
+}
+
+.hero-content p {
+    max-width: 480px;
+    color: #52615a;
+    margin-bottom: 28px;
+    font-size: 16px;
+}
+
+.hero-visual {
+    width: 320px;
+    height: 320px;
+    background-color: #183B36;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.hero-symbol {
+    font-size: 110px;
+    font-weight: 800;
+    color: #D8A76C;
+}
+
+.hero-visual p {
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   5. HOME PAGE - FEATURES
+========================================= */
+
+.section {
+    padding: 75px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    color: #183B36;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #68736e;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 13px;
+    border: 1px solid #e5eae5;
+    transition: 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(24, 59, 54, 0.08);
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    background-color: #DCE8DC;
+    color: #183B36;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    color: #183B36;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #68736e;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.feature-card a,
+.small-link {
+    color: #967344;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.feature-card a:hover,
+.small-link:hover {
+    color: #183B36;
+}
+
+
+/* =========================================
+   6. HOME PAGE - ABOUT SECTION
+========================================= */
+
+.about-section {
+    background-color: #ffffff;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-section h2 {
+    color: #183B36;
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+.about-section p {
+    color: #68736e;
+    font-size: 15px;
+}
+
+.notice {
+    margin: 55px 10%;
+    padding: 25px;
+    background-color: #DCE8DC;
+    border-left: 5px solid #D8A76C;
+    border-radius: 7px;
+}
+
+.notice strong {
+    color: #183B36;
+}
+
+.notice p {
+    margin-top: 8px;
+    color: #52615a;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   7. GENERAL INNER PAGE HEADER
+========================================= */
+
+.page-header {
+    padding: 65px 10%;
+    background-color: #DCE8DC;
+    text-align: center;
+}
+
+.page-header h1 {
+    color: #183B36;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.page-header p {
+    color: #52615a;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.page-content {
+    padding: 55px 10%;
+    min-height: 400px;
+}
+
+
+/* =========================================
+   8. IMPROVED CENTRE SEARCH FORM
+========================================= */
+
+.search-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #e2e8e3;
+    margin-bottom: 45px;
+}
+
+.search-heading {
+    margin-bottom: 24px;
+}
+
+.search-heading h2 {
+    color: #183B36;
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+
+.search-heading p {
+    color: #68736e;
+    font-size: 14px;
+}
+
+.search-form {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr auto;
+    align-items: end;
+    gap: 18px;
+}
+
+.search-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.search-field label {
+    font-weight: 600;
+    color: #333A38;
+    font-size: 14px;
+}
+
+.search-field input,
+.search-field select {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid #cbd5ce;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #333A38;
+    font-size: 14px;
+}
+
+.search-field input:focus,
+.search-field select:focus {
+    outline: 3px solid #dce8dc;
+    border-color: #183B36;
+}
+
+.search-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.search-button {
+    min-height: 48px;
+    padding: 12px 22px;
+    background: #183B36;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.search-button:hover {
+    background: #28574e;
+}
+
+.clear-search {
+    text-align: center;
+    color: #183B36;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.clear-search:hover {
+    color: #967344;
+}
+
+
+/* =========================================
+   9. CENTRE SEARCH RESULTS
+========================================= */
+
+.results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.results-heading h2 {
+    color: #183B36;
+    margin-top: 6px;
+    font-size: 23px;
+}
+
+.result-count {
+    background: #DCE8DC;
+    color: #183B36;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.centre-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.panel {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e5eae5;
+}
+
+.centre-card {
+    padding: 25px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.centre-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(24, 59, 54, 0.09);
+}
+
+.centre-label {
+    color: #8b754e;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.centre-card h3 {
+    color: #183B36;
+    margin: 12px 0 20px;
+    font-size: 19px;
+}
+
+.centre-information {
+    border-top: 1px solid #e6ebe6;
+    border-bottom: 1px solid #e6ebe6;
+    padding: 15px 0;
+    margin-bottom: 18px;
+}
+
+.centre-information p {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 12px;
+}
+
+.centre-information p:last-child {
+    margin-bottom: 0;
+}
+
+.centre-information strong {
+    font-size: 13px;
+    color: #68736e;
+}
+
+.centre-information span {
+    color: #333A38;
+    font-size: 14px;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px 25px;
+}
+
+.empty-state h3 {
+    color: #183B36;
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    color: #68736e;
+    margin-bottom: 18px;
+}
+
+.demo-notice {
+    margin-top: 30px;
+    padding: 16px;
+    background: #f4f1e9;
+    border-left: 4px solid #D8A76C;
+    border-radius: 6px;
+    color: #555c57;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   10. CENTRE DETAILS PAGE
+========================================= */
+
+.centre-details {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.centre-details h2 {
+    color: #183B36;
+    margin-bottom: 18px;
+}
+
+.details-section {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid #e5eae5;
+}
+
+.details-section h3 {
+    color: #183B36;
+    margin-bottom: 15px;
+}
+
+.details-section p {
+    margin-bottom: 10px;
+    color: #52615a;
+}
+
+.details-section strong {
+    color: #333A38;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #967344;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: #183B36;
+}
+
+
+/* =========================================
+   11. ENROLMENT AND PATHWAYS PAGES
+========================================= */
+
+.page-content h2 {
+    color: #183B36;
+    margin-bottom: 15px;
+}
+
+.page-content h3 {
+    color: #183B36;
+}
+
+.page-content p {
+    color: #68736e;
+    margin-bottom: 15px;
+}
+
+.page-content ol,
+.page-content ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.page-content li {
+    margin-bottom: 12px;
+    color: #52615a;
+}
+
+.page-content .panel {
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   12. CONTACT PAGE
+========================================= */
+
+.contact-section {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact-section .panel {
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   13. FOOTER
+========================================= */
+
+.footer {
+    padding: 40px 10%;
+    background-color: #183B36;
+    color: #ffffff;
+    text-align: center;
+}
+
+.footer h3 {
+    color: #D8A76C;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: #dce8dc;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer-note {
+    font-size: 12px;
+    opacity: 0.8;
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   14. ACCESSIBILITY
+========================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #D8A76C;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   15. RESPONSIVE DESIGN - TABLETS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+    }
+
+    .navbar nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-visual {
+        width: 240px;
+        height: 240px;
+    }
+
+    .hero-symbol {
+        font-size: 85px;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .page-content {
+        padding: 45px 7%;
+    }
+
+    .search-form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .search-actions {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* =========================================
+   16. RESPONSIVE DESIGN - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-visual {
+        width: 200px;
+        height: 200px;
+    }
+
+    .hero-symbol {
+        font-size: 70px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 50px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about-section h2 {
+        font-size: 25px;
+    }
+
+    .notice {
+        margin: 35px 7%;
+    }
+
+    .page-header {
+        padding: 45px 7%;
+    }
+
+    .page-header h1 {
+        font-size: 29px;
+    }
+
+    .page-content {
+        padding: 35px 6%;
+    }
+
+    .search-container {
+        padding: 20px;
+    }
+
+    .search-form {
+        grid-template-columns: 1fr;
+    }
+
+    .search-actions {
+        grid-column: auto;
+    }
+
+    .search-button {
+        width: 100%;
+    }
+
+    .results-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .centre-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        padding: 35px 7%;
+    }
+
+}
